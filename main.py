@@ -2,7 +2,7 @@ import os
 
 TEXT = (
     "Formula: [name], saw [trigger]; [peer] cut [metric] by [result] — [offer]\n"
-    "Example: Priya, saw Harbor Health hire 4 clinicians; Lumen cut intake delays by 3 days in 6 weeks — want the 3-question intake checklist?"
+    "Example: Priya, saw Harbor Health hire 4 clinicians; Fernway cut new-patient wait by 9 days in 6 weeks — want the 3-question intake checklist?"
 )
 
 
